@@ -16,14 +16,14 @@ strength value
 apply value
 presets
 
-The Colour Tab
+## The Colour Tab
 
 copy value
 colour value
 apply value
 presets
 
-The Gradient Tab
+## The Gradient Tab
 
 Linear Tab
 reset gradient values
@@ -33,25 +33,25 @@ rotation
 scale
 mirror
 
-Spherical Tab
+### Spherical Tab
 reset gradient values
 use world position
 local/world offset
 distance
 
-Normal Tab
+### Normal Tab
 reset gradient values
 use world direction
 normal direction
 balance
 
-Engine Section
+### Engine Section
 Engine
 channel selectors
 bake
 bake alpha
 
 
-Channel Viewer Section
+## Channel Viewer Section
 channel viewer
 gradient viewer
