@@ -18,14 +18,25 @@ The channel selectors represent the red, green, blue and alpha vertex colour cha
 
 ### Copy
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/copy.JPG?raw=true)
+
 This button opens a sub menu with four buttons labelled R, G, B and A. By then selecting one of those the average strength of the currently selected vertices from the corresponding channel will be stored in the current strength value.
 
 ### Strength
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/strength.JPG?raw=true)
+
+This is the strength value that is used when applying strength values to a vertices vertex colour values.
+
 ### Apply
+
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/apply.JPG?raw=true)
+
+This button applies the current strength value to all of the vertices of the current vertex, edge or face selection.
 
 ### Presets
 
+For explanation of presets see: 
 
 # The Colour Tab
 
