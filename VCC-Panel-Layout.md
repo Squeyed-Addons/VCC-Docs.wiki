@@ -18,7 +18,7 @@ The channel selectors represent the red, green, blue and alpha vertex colour cha
 
 ### Copy
 
-
+This button opens a sub menu with four buttons labelled R, G, B and A. By then selecting one of those the average strength of the currently selected vertices from the corresponding channel will be stored in the current strength value.
 
 ### Strength
 
@@ -91,7 +91,7 @@ The channel selectors represent the red, green, blue and alpha vertex colour cha
 
 # Channel Viewer Section
 
-If there is a button here labelled "Locate/Import Channel Viewer" this means that when the Blend file loaded the add-on was unable to locate the Channel Viewer material, in this case you need to click this button to import it.
+If there is a button here labelled "Locate/Import Channel Viewer" this means that when the Blend file loaded the add-on was unable to locate the Channel Viewer material, in this case you need to click this button to import it. Once the material has been imported you'll be able to view isolated colour channels.
 
 ### channel viewer
 
