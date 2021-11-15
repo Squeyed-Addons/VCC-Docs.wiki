@@ -13,5 +13,4 @@ Features:
 * Copy channel strength and colour values from vertices to be re-used
 * Includes a custom shader that allows the user to view individual colour channels (RGBA) in isolation or the RGB elements as normal, this shader is controlled directly through the VCC Panel
 * Save strength values and colour values to a list of presets, this list is independant from Blend files and can be accessed from any project
-* 
-* 
+* Bake colour gradients to selected vertex or faces in linear, spherical or normal direction forms
