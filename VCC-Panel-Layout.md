@@ -1,57 +1,61 @@
-The VCC panel is made up of three main sections.
+The VCC panel is made up of three main tabs.
 
-The sections are:
+The tabs are:
 * Strength
 * Colour
 * Gradient
 
 The first two are very similar but Gradient has a further three sub sections.
-Each Section can be accessed by using the corresponding buttons near the top of the panel.
+Each tab can be accessed by using the corresponding buttons near the top of the panel.
 
-## The Strength Tab
+# The Strength Tab
 
-channel selectors
-copy value
-strength value
-apply value
-presets
+###channel selectors
+###copy value
+###strength value
+###apply value
+###presets
 
-## The Colour Tab
+# The Colour Tab
 
-copy value
-colour value
-apply value
-presets
+###copy value
+###colour value
+###apply value
+###presets
 
-## The Gradient Tab
+# The Gradient Tab
 
-Linear Tab
-reset gradient values
-use world position
-local/world offset
-rotation
-scale
-mirror
+##Linear Tab
 
-### Spherical Tab
-reset gradient values
-use world position
-local/world offset
-distance
+###reset gradient values
+###use world position
+###local/world offset
+###rotation
+###scale
+###mirror
 
-### Normal Tab
-reset gradient values
-use world direction
-normal direction
-balance
+## Spherical Tab
 
-### Engine Section
-Engine
-channel selectors
-bake
-bake alpha
+###reset gradient values
+###use world position
+###local/world offset
+###distance
+
+## Normal Tab
+
+###reset gradient values
+###use world direction
+###normal direction
+###balance
+
+## Engine Section
+
+###Engine
+###channel selectors
+###bake
+###bake alpha
 
 
-## Channel Viewer Section
-channel viewer
-gradient viewer
+# Channel Viewer Section
+###channel viewer
+###gradient viewer
