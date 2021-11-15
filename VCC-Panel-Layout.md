@@ -56,6 +56,10 @@ This is the colour value that is used when applying colour values to the selecte
 
 ### Apply
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/apply.JPG?raw=true)
+
+This button applies the current colour value to all of the vertices of the current vertex, edge or face selection.
+
 ### Presets
 
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/presets.JPG?raw=true)
