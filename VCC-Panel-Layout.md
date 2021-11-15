@@ -36,18 +36,31 @@ This button applies the current strength value to all of the vertices of the cur
 
 ### Presets
 
-For explanation of presets see: 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/presets.JPG?raw=true)
+
+For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/Presets-Explained
 
 # The Colour Tab
 
 ### Copy
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/copy.JPG?raw=true)
+
+This sets the stored Colour value to the average colour value of the selected vertices' vertex colour value.
+
 ### Colour
+
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/colour.JPG?raw=true)
+
+This is the colour value that is used when applying colour values to the selected vertices' vertex colour values.
 
 ### Apply
 
 ### Presets
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/presets.JPG?raw=true)
+
+For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/Presets-Explained
 
 # The Gradient Tab
 
