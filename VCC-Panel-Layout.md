@@ -11,27 +11,31 @@ Each tab can be accessed by using the corresponding buttons near the top of the 
 
 # The Strength Tab
 
-### channel selectors
+### Channel Selector
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/channel%20selector.JPG?raw=true)
+
 The channel selectors represent the red, green, blue and alpha vertex colour channels, if for example the "R" button is highlighted, this means that any strength value applied will be applied to the red vertex colour channel.
 
-### copy value
+### Copy
 
-### strength value
 
-### apply value
 
-### presets
+### Strength
+
+### Apply
+
+### Presets
 
 
 # The Colour Tab
 
-### copy value
+### Copy
 
-### colour value
+### Colour
 
-### apply value
+### Apply
 
-### presets
+### Presets
 
 
 # The Gradient Tab
@@ -39,55 +43,55 @@ The channel selectors represent the red, green, blue and alpha vertex colour cha
 
 ## Linear Tab
 
-### reset gradient values
+### Reset
 
-### use world position
+### Use World Position
 
-### local/world offset
+### Local/World Offset
 
-### rotation
+### Rotation
 
-### scale
+### Scale
 
-### mirror
+### Mirror
 
 
 ## Spherical Tab
 
-### reset gradient values
+### Reset
 
-### use world position
+### Use World Position
 
-### local/world offset
+### Local/World Offset
 
-### distance
+### Distance
 
 
 ## Normal Tab
 
-### reset gradient values
+### Reset
 
-### use world direction
+### Use World Direction
 
-### normal direction
+### Normal Direction
 
-### balance
+### Balance
 
 
 ## Engine Section
 
 ### Engine
 
-### channel selectors
+### Channel Selector
 
-### bake
+### Bake
 
-### bake alpha
+### Bake Alpha
 
 
 # Channel Viewer Section
 
-If there is a button here labelled "
+If there is a button here labelled "Locate/Import Channel Viewer" this means that when the Blend file loaded the add-on was unable to locate the Channel Viewer material, in this case you need to click this button to import it.
 
 ### channel viewer
 
