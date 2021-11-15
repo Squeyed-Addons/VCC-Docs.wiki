@@ -1,13 +1,9 @@
 The VCC panel is made up of three main tabs.
 
-The tabs are:
-* Strength
-* Colour
-* Gradient
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/main%20tabs.JPG?raw=true)
 
 The first two are very similar but Gradient has a further three sub sections.
 Each tab can be accessed by using the corresponding buttons near the top of the panel.
-
 
 # The Strength Tab
 
@@ -66,6 +62,7 @@ This button applies the current colour value to all of the vertices of the curre
 
 For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/Presets-Explained
 
+
 # The Gradient Tab
 
 
@@ -110,17 +107,32 @@ For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/P
 
 ### Engine
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/bake%20incorrect.JPG?raw=true)
+
+While using the gradient baking feature the rendering engine must be set to Cycles. When the message in the above image appears, the baking controls will not appear below "Engine".
+
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/bake%20correct.JPG?raw=true)
+
 ### Channel Selector
+
+These three channel selector buttons control which of the red, green and blue colour channels of the gradient will be baked into your mesh's vertex colours.
 
 ### Bake
 
+"Bake" takes the colour values from the gradient shader and applies them to the vertices of the currently selected vertex, edges or faces. Only the red, green and blue channels are covered in this instance and also affected by the channel selector values.
+
 ### Bake Alpha
 
+"Bake Alpha" takes the strength values from the gradient shader and applies them to the vertices of the currently selected vertex, edges or faces. Only the alpha channel is covered in this instance.
 
 # Channel Viewer Section
 
 If there is a button here labelled "Locate/Import Channel Viewer" this means that when the Blend file loaded the add-on was unable to locate the Channel Viewer material, in this case you need to click this button to import it. Once the material has been imported you'll be able to view isolated colour channels.
 
+IMPORTANT: To use the Channel Viewer material, you must apply it to each mesh you require, you must also set the shading in your viewport to "Material".
+
 ### channel viewer
+
+The five buttons in this row allow you 
 
 ### gradient viewer
