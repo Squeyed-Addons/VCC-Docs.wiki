@@ -70,7 +70,11 @@ For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/P
 
 ### Reset
 
+This resets all of the gradient portion of the Channel Selector material back to it's default settings.
+
 ### Use World Position
+
+When disabled the offset values are calculated in each mesh's local space, when enabled the offset values are calculated in world space.
 
 ### Local/World Offset
 
@@ -78,14 +82,21 @@ For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/P
 
 ### Scale
 
+Scale allows you to squash or stretch your gradient. A scale of 1 is equal to 1m, 0.5 is equal to 50cm for example. The Mirror setting is not included in this calculation, in that circumstance 1 would be equal to 2m.
+
 ### Mirror
 
+Mirror extends the usual 0 - 1 range of the gradient effect, with Mirror enabled the range should be considered as though it were -1 - 0 - 1.
 
 ## Spherical Tab
 
 ### Reset
 
+This resets all of the gradient portion of the Channel Selector material back to it's default settings.
+
 ### Use World Position
+
+When disabled the offset values are calculated in each mesh's local space, when enabled the offset values are calculated in world space.
 
 ### Local/World Offset
 
@@ -96,7 +107,11 @@ For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/P
 
 ### Reset
 
+This resets all of the gradient portion of the Channel Selector material back to it's default settings.
+
 ### Use World Direction
+
+When disabled the normal direction is calculated in each mesh's local space, when enabled the normal direction is calculated in world space.
 
 ### Normal Direction
 
@@ -129,10 +144,20 @@ These three channel selector buttons control which of the red, green and blue co
 
 If there is a button here labelled "Locate/Import Channel Viewer" this means that when the Blend file loaded the add-on was unable to locate the Channel Viewer material, in this case you need to click this button to import it. Once the material has been imported you'll be able to view isolated colour channels.
 
-IMPORTANT: To use the Channel Viewer material, you must apply it to each mesh you require, you must also set the shading in your viewport to "Material".
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/shading.JPG?raw=true)
+
+IMPORTANT: To use the Channel Viewer material, you must apply it to each mesh you require, you must also set the shading in your viewport to "Material Preview".
 
 ### channel viewer
 
-The five buttons in this row allow you 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/channel%20viewer.JPG?raw=true)
+
+The five buttons in this row control which vertex colour channels are viewed through the Channel Viewer material. From left to right the options are Red, Green, Blue, Alpha and lastly a combination of red, green and blue.
 
 ### gradient viewer
+
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/gradient%20viewer.JPG?raw=true)
+
+The "Gradient Viewer" allows you to get a preview of what the vertex colours baked from your gradient may end up looking like, though a variety of variables including mesh resolution, placement of each vertex, triangulation etc can affect your final bake.
+
+The five buttons in this row control which gradient colour channels are viewed through the Channel Viewer material. From left to right the options are Red, Green, Blue, Alpha and lastly a combination of red, green and blue.
