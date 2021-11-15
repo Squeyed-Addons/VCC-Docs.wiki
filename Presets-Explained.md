@@ -1,0 +1,1 @@
+Here is an explanation of VCC's preset system, this applies to both Strength and Colour Presets.
