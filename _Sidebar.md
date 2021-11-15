@@ -5,6 +5,6 @@
 **Getting Started**
 
 * [Installation & Upgrading](https://github.com/SqueyedGuy/VCC-Docs/wiki/Installation-&-Upgrading)
-* [Accessing the VCC Panel](https://github.com/SqueyedGuy/VCC-Docs/wiki/Accessing-VCC-Panels)
+* [Accessing the VCC Panel](https://github.com/SqueyedGuy/VCC-Docs/wiki/Accessing-the-VCC-panel)
 
 **Important Information**
