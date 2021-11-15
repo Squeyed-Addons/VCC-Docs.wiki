@@ -5,3 +5,5 @@
 **Getting Started**
 
 * [Installation & Upgrading](https://github.com/SqueyedGuy/VCC-Docs/wiki/Installation-&-Upgrading)
+
+**Important Information**
