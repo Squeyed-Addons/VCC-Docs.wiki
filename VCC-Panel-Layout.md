@@ -24,6 +24,34 @@ apply value
 presets
 
 The Gradient Tab
+
 Linear Tab
+reset gradient values
+use world position
+local/world offset
+rotation
+scale
+mirror
+
 Spherical Tab
+reset gradient values
+use world position
+local/world offset
+distance
+
 Normal Tab
+reset gradient values
+use world direction
+normal direction
+balance
+
+Engine Section
+Engine
+channel selectors
+bake
+bake alpha
+
+
+Channel Viewer Section
+channel viewer
+gradient viewer
