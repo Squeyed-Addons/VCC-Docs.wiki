@@ -12,6 +12,7 @@ Each tab can be accessed by using the corresponding buttons near the top of the 
 # The Strength Tab
 
 ### channel selectors
+The channel selectors represent the red, green, blue and alpha vertex colour channels, if for example the "R" button is highlighted, this means that any strength value applied will be applied to the red vertex colour channel.
 
 ### copy value
 
@@ -85,6 +86,8 @@ Each tab can be accessed by using the corresponding buttons near the top of the 
 
 
 # Channel Viewer Section
+
+If there is a button here labelled "
 
 ### channel viewer
 
