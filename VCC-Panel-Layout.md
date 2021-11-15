@@ -11,81 +11,81 @@ Each tab can be accessed by using the corresponding buttons near the top of the 
 
 # The Strength Tab
 
-###channel selectors
+### channel selectors
 
-###copy value
+### copy value
 
-###strength value
+### strength value
 
-###apply value
+### apply value
 
-###presets
+### presets
 
 
 # The Colour Tab
 
-###copy value
+### copy value
 
-###colour value
+### colour value
 
-###apply value
+### apply value
 
-###presets
+### presets
 
 
 # The Gradient Tab
 
 
-##Linear Tab
+## Linear Tab
 
-###reset gradient values
+### reset gradient values
 
-###use world position
+### use world position
 
-###local/world offset
+### local/world offset
 
-###rotation
+### rotation
 
-###scale
+### scale
 
-###mirror
+### mirror
 
 
 ## Spherical Tab
 
-###reset gradient values
+### reset gradient values
 
-###use world position
+### use world position
 
-###local/world offset
+### local/world offset
 
-###distance
+### distance
 
 
 ## Normal Tab
 
-###reset gradient values
+### reset gradient values
 
-###use world direction
+### use world direction
 
-###normal direction
+### normal direction
 
-###balance
+### balance
 
 
 ## Engine Section
 
-###Engine
+### Engine
 
-###channel selectors
+### channel selectors
 
-###bake
+### bake
 
-###bake alpha
+### bake alpha
 
 
 # Channel Viewer Section
 
-###channel viewer
+### channel viewer
 
-###gradient viewer
+### gradient viewer
