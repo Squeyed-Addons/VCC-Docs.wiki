@@ -10,7 +10,7 @@ Each tab can be accessed by using the corresponding buttons near the top of the 
 ***
 
 # The Strength Tab
-***
+
 ### Channel Selector
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/channel%20selector.JPG?raw=true)
 
