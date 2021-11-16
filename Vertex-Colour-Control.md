@@ -2,7 +2,7 @@ Welcome to the Vertex Colour Control wiki!
 
 Here you will find all of the information you will require to install and use the Vertex Colour Control Blender addon.
 
-![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/VCC%20Title%20Image.png?raw=true)
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/VCC%20Title%20Image.png?raw=true)
 
 The VCC add-on was designed primarily to allow easier access to more precise vertex colour controls and be able to work on multiple meshes at once, though it has grown since that initial idea and will continue to grow in future.
 
