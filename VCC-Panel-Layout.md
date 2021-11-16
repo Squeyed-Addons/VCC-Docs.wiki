@@ -5,6 +5,9 @@ The most important part of the VCC panel is made up of three main tabs.
 The first two are very similar but Gradient has a further three sub sections.
 Each tab can be accessed by using the corresponding buttons near the top of the panel.
 
+* Strength works with individual or multiple channels using 0 - 1 grayscale values, 0 being black and 1 white.
+* Colour uses full 4 channel colours, Red, Green, Blue and Alpha.
+* Gradient uses several different gradient approaches and includes the option to apply values to individual or multiple channels.
 
 
 ***
