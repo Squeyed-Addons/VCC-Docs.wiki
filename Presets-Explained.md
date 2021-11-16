@@ -20,4 +20,10 @@ After selecting the Presets button you will be presented with a menu like this, 
 
 ![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20colour%20main.jpg?raw=true)
 
-## Show Favourites Button
+## Show Favourites
+
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20icon%20heart.jpg?raw=true)
+
+When selected the only presets in the list will be those that have been set as favourites. This allows you to reduce a longer list of presets down to a smaller, managable and more pertinently useful selection.
+
+##
