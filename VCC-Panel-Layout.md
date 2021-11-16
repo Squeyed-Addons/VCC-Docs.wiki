@@ -1,4 +1,4 @@
-The VCC panel is made up of three main tabs.
+The most important part of the VCC panel is made up of three main tabs.
 
 ![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/main%20tabs.JPG?raw=true)
 
@@ -210,3 +210,16 @@ The five buttons in this row control which vertex colour channels are viewed thr
 The "Gradient Viewer" allows you to get a preview of what the vertex colours baked from your gradient may end up looking like, though a variety of variables including mesh resolution, placement of each vertex, triangulation etc can affect your final bake.
 
 The five buttons in this row control which gradient colour channels are viewed through the Channel Viewer material. From left to right the options are Red, Green, Blue, Alpha and lastly a combination of red, green and blue.
+
+
+## Additional Settings
+
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/Additional%20Settings%20Icon.jpg?raw=true)
+
+Currently the Additional Settings Button only accounts for one option but will likely host more in the future.
+
+### Use Custom Layer Name
+
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/custom%20layer%20name%20popup.jpg?raw=true)
+
+Using a custom layer name overrides the default vertex colour layer name of "VCC Colour". This would probably be most useful if you wanted to prevent another layer from being overwritten or if you wanted to add to an existing layer that is not called "VCC Colour".
