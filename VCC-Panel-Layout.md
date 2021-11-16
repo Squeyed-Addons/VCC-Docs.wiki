@@ -105,6 +105,7 @@ Scale allows you to squash or stretch your gradient. A scale of 1 is equal to 1m
 
 Mirror extends the usual 0 - 1 range of the gradient effect, with Mirror enabled the range should be considered as though it were -1 - 0 - 1.
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/linear%20colour%20ramp.JPG?raw=true)
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/mirrored%20linear%20example.jpg?raw=true)
 
 The example on the left shows an unmirrored linear gradient and on right a mirrored linear gradient.
@@ -153,6 +154,7 @@ When disabled the normal direction is calculated in each mesh's local space, whe
 
 Normal Direction is the direction which the ending of the gradient colour ramp is aimed. The default value of (0, 0, 1) is pointing directly upwards, in this case the 0 position on the colour ramp would be projected onto mesh normals that face directly down while the 1 position on the colour ramp would be project onto the mesh normals that point directly up.
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/normail%20direction%20colour%20ramp.JPG?raw=true) ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/normal%20direction.JPG?raw=true)
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/normal%20example.jpg?raw=true)
 
 This is an example of an upward (0, 0, 1) Normal Direction value, the left image is of a flat shaded mesh and the right image is a smooth shaded mesh.
