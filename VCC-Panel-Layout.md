@@ -5,6 +5,10 @@ The VCC panel is made up of three main tabs.
 The first two are very similar but Gradient has a further three sub sections.
 Each tab can be accessed by using the corresponding buttons near the top of the panel.
 
+
+
+***
+
 # The Strength Tab
 
 ### Channel Selector
@@ -36,6 +40,10 @@ This button applies the current strength value to all of the vertices of the cur
 
 For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/Presets-Explained
 
+
+
+***
+
 # The Colour Tab
 
 ### Copy
@@ -62,6 +70,9 @@ This button applies the current colour value to all of the vertices of the curre
 
 For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/Presets-Explained
 
+
+
+***
 
 # The Gradient Tab
 
@@ -139,6 +150,10 @@ These three channel selector buttons control which of the red, green and blue co
 ### Bake Alpha
 
 "Bake Alpha" takes the strength values from the gradient shader and applies them to the vertices of the currently selected vertex, edges or faces. Only the alpha channel is covered in this instance.
+
+
+
+***
 
 # Channel Viewer Section
 
