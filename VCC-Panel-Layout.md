@@ -127,7 +127,7 @@ These controls affect the origin point of the gradient, they are directly affect
 
 ### Distance
 
-The Distance value is calculated as the distance from the Local/World Offset. It is comprised of two values, the Min (minimum) and Max (maximum). The Min value represents the starting or 0 point of the gradient's colour ramp and the Max value is the ending or 1 point of the gradient's colour ramp. If the distance to the points on the mesh you intend to apply the gradient to are not within the Min and Max values you won't get the benefit of the gradient.
+The Distance value is calculated as the distance from the Local/World Offset. It is comprised of two values, the Min (minimum) and Max (maximum). The Min value represents the starting or 0 position of the gradient's colour ramp and the Max value is the ending or 1 position of the gradient's colour ramp. If the distance to the points on the mesh you intend to apply the gradient to are not within the Min and Max values you won't get the benefit of the gradient.
 
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/spike%20ball%20colour%20ramp.JPG?raw=true) ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/spike%20ball%20distance.JPG?raw=true)
 
@@ -151,7 +151,7 @@ When disabled the normal direction is calculated in each mesh's local space, whe
 
 ### Normal Direction
 
-Normal Direction is the direction which the ending of the gradient colour ramp is aimed. The default value of (0, 0, 1) is pointing directly upwards, in this case the 0 point on the colour ramp would be projected onto mesh normals that face directly down while the 1 point on the colour ramp would be project onto the mesh normals that point directly up.
+Normal Direction is the direction which the ending of the gradient colour ramp is aimed. The default value of (0, 0, 1) is pointing directly upwards, in this case the 0 position on the colour ramp would be projected onto mesh normals that face directly down while the 1 position on the colour ramp would be project onto the mesh normals that point directly up.
 
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/normal%20example.jpg?raw=true)
 
