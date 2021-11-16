@@ -129,7 +129,7 @@ The Distance value is calculated as the distance from the Local/World Offset. It
 
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/spike%20ball.JPG?raw=true)
 
-This example shows a spike sphere where the vertices that make up the spherical portion are all approxamitely 1m from the mesh origin point, the tips of the spikes are just over 1.5m from the origin.
+This example shows a spiked sphere where the vertices that make up the spherical portion are all approxamitely 1m from the mesh origin point, the tips of the spikes are just over 1.5m from the origin.
 
 Note: If the Max value is less than the Min value then the gradient will be inverted.
 
