@@ -10,7 +10,7 @@ Each tab can be accessed by using the corresponding buttons near the top of the 
 ***
 
 # The Strength Tab
-
+***
 ### Channel Selector
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/channel%20selector.JPG?raw=true)
 
@@ -26,7 +26,7 @@ This button opens a sub menu with four buttons labelled R, G, B and A. By then s
 
 ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/strength.JPG?raw=true)
 
-This is the strength value that is used when applying strength values to a vertices vertex colour values.
+This is the value that is used when applying strength values to a vertices' vertex colour values.
 
 ### Apply
 
@@ -81,6 +81,8 @@ For an explanation of presets see: https://github.com/SqueyedGuy/VCC-Docs/wiki/P
 
 ### Reset
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/reset%20gradient.JPG?raw=true)
+
 This resets all of the gradient portion of the Channel Selector material back to it's default settings.
 
 ### Use World Position
@@ -89,7 +91,11 @@ When disabled the offset values are calculated in each mesh's local space, when 
 
 ### Local/World Offset
 
+These controls affect the origin point of the gradient, they are directly affected by the "Use World Position" value. If "Use World Position" is true then the offset will be calculated from the world origin (0, 0, 0), if "Use World Position is false then the mesh pivot point will be used as the origin for the offset calculation.
+
 ### Rotation
+
+You can rotate your gradient on two axis, X and Y, the reason for the absence of the Z axis is that the gradient is projected along the Z axis prior to the rotation.
 
 ### Scale
 
@@ -103,6 +109,8 @@ Mirror extends the usual 0 - 1 range of the gradient effect, with Mirror enabled
 
 ### Reset
 
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/reset%20gradient.JPG?raw=true)
+
 This resets all of the gradient portion of the Channel Selector material back to it's default settings.
 
 ### Use World Position
@@ -111,12 +119,21 @@ When disabled the offset values are calculated in each mesh's local space, when 
 
 ### Local/World Offset
 
+These controls affect the origin point of the gradient, they are directly affected by the "Use World Position" value. If "Use World Position" is true then the offset will be calculated from the world origin (0, 0, 0), if "Use World Position is false then the mesh pivot point will be used as the origin for the offset calculation.
+
 ### Distance
 
+The Distance value is calculated as the distance from the Local/World Offset. It is comprised of two values, the Min (minimum) and Max (maximum). The Min value represents the starting or 0 point of the gradient's colour ramp and the Max value is the ending or 1 point of the gradient's colour ramp. If the distance to the points on the mesh you intend to apply the gradient to are not within the Min and Max values you won't get the benefit of the gradient.
+
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/spike%20ball%20colour%20ramp.JPG?raw=true) ![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/spike%20ball%20distance.JPG?raw=true)
+
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/spike%20ball.JPG?raw=true)
 
 ## Normal Tab
 
 ### Reset
+
+![](https://github.com/SqueyedGuy/VCC-Docs/blob/main/Media/Images/reset%20gradient.JPG?raw=true)
 
 This resets all of the gradient portion of the Channel Selector material back to it's default settings.
 
