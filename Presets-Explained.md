@@ -20,10 +20,30 @@ After selecting the Presets button you will be presented with a menu like this, 
 
 ![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20colour%20main.jpg?raw=true)
 
-## Show Favourites
+### Show Favourites
 
 ![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20icon%20heart.jpg?raw=true)
 
 When selected the only presets in the list will be those that have been set as favourites. This allows you to reduce a longer list of presets down to a smaller, managable and more pertinently useful selection.
 
-##
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20colour%20show%20favourites.jpg?raw=true)
+
+### Add New Preset
+
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20icon%20plus.jpg?raw=true)
+
+This will add your current Strength or Colour value to the bottom of your preset list. The value can still be changed once it's in the preset list by selecting it directly.
+
+### Lock
+
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20icon%20lock.jpg?raw=true)
+
+When this is selected it unlocks this list of presets so that you can move the presets up and down their list as well as delete them as seen in the image below:
+
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20icon%20edit%20strip.jpg?raw=true)
+
+### Page Controls
+
+![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/preset%20icon%20page.jpg?raw=true)
+
+If you have more than 10 presets in a list you can use the arrow buttons at the bottom of the presets panel to move the visible section of the list up or down. To the right of the buttons is the list number of the top value currently visible, then the bottom value currently visible and lastly the total number of presets in the list.
