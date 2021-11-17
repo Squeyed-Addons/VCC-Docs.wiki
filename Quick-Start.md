@@ -8,7 +8,7 @@ Though before applying any values, to see them you need to be able to view them.
 
 ***
 
-To use the VCC Channel Viewer material open the VCC Panel via the key binding (alt - c) or find it in your N-Panel, then at the bottom of the panel there should be a button called "Import Channel Viewer", click that.
+To use the VCC Channel Viewer material open the VCC Panel via the key binding (default: alt + c) or find it in your N-Panel, then at the bottom of the panel there should be a button called "Import Channel Viewer", click that.
 
 ![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/Getting%20Started%20Import%20CV.jpg?raw=true)
 
@@ -40,7 +40,7 @@ Then in the 3D-View select the components of each mesh you wish to apply values 
 
 ***
 
-Now open the VCC Panel either using the key binding (default alt + c) or find the panel in your N-Panel.
+Now open the VCC Panel either using the key binding (default: alt + c) or find it in your N-Panel.
 
 ![](https://github.com/Squeyed-Addons/VCC-Docs/blob/main/Media/Images/Getting%20Started%20Open%20Panel.jpg?raw=true)
 
