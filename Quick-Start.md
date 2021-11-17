@@ -30,4 +30,4 @@ Now click the brush icon, this will apply your chosen Strength value to your cho
 The other simple function on this tab is the dropper button to the left of the Strength value, this button copies the average stength value of the channel you select, the average is calculated from all of the components you have selected, so for precision you would only select a single component.
 
 
-The Colour tab is practically the same as the Strength tab, but the Gradient tab is quite different.
+The Colour tab is practically the same as the Strength tab, but the Gradient tab is quite different, you can either experiment on your own or look at the VCC Panel Layout page of this documentation to understand it further, though the basic idea of selecting the vertex, edges or faces before applying values remains the same.
