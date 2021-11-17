@@ -1,6 +1,6 @@
 **Vertex Colour Control Documentation**
 
-* [About VCC](https://github.com/Squeyed-Addons/VCC-Docs/wiki/Vertex-Colour-Control)
+* [About VCC](https://github.com/Squeyed-Addons/VCC-Docs/wiki)
 
 **Getting Started**
 
